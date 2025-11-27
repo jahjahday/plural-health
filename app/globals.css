@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --background: #EDF0F8;
+  --foreground: #171717;
+  --color-primary: #0B0C7D;
+  --color-darkPrimary: #051438;
+  --color-tableText: #A6AFC2;
+  --color-textColor: #677597;
+}
+
+.react-calendar-custom {
+  background: transparent !important;
+  border: none !important;
+  margin: auto;
+  width: 100% !important;
+}
+
+.react-calendar__navigation {
+  display: none !important;
+  /* Hide default month header */
+}
+
+.react-calendar__month-view__weekdays {
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  color: #051438;
+  /* Make weekdays white */
+  text-decoration: none !important;
+}
+
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none !important;
+}
+
+.react-calendar__tile {
+  padding: 0.5rem 0;
+  color: white !important;
+}
+
+.react-calendar__tile--now {
+  background: transparent !important;
+}
+
+.react-calendar__tile:hover {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+  border-radius: 50% !important;
+}
+
+.react-calendar__tile:disabled {
+  color: #9CA3AF !important;
+  background-color: transparent !important;
+  border-radius: 50%;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.react-calendar__tile--active {
+  background-color: #7A90C2 !important;
+  color: white !important;
+  border-radius: 50% !important;
+  transform: scale(1.05);           /* Slight emphasis */
+}
+
+.react-calendar__month-view__days__day {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.react-calendar__navigation {
+  display: none !important;
+  /* Hides default month/year header */
+}
+
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--color-primary);
+  --color-darkPrimary: var(--color-darkPrimary);
+  --color-tableText: var(--color-tableText);
+  --color-textColor: var(--color-textColor);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
